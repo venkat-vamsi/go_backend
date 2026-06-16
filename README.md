@@ -13,7 +13,7 @@ A simple REST API to manage users with their date of birth. The API calculates a
 ## Prerequisites
 
 - Go 1.21+ (https://golang.org/dl/)
-- PostgreSQL with pgAdmin (already installed)
+- PostgreSQL with pgAdmin
 
 ## Setup
 
