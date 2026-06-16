@@ -69,7 +69,7 @@ func ErrorHandler(c *fiber.Ctx, err error) error {
 	}
 
 	return c.Status(code).JSON(fiber.Map{
-		"error":      fiber.StatusText(code),
+		"error":      "Error",
 		"message":    err.Error(),
 		"request_id": requestID,
 	})

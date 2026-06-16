@@ -102,12 +102,6 @@ curl -X DELETE http://localhost:3000/api/users/1
 - **name**: Required, 2-100 characters
 - **dob**: Required, format YYYY-MM-DD, must be a past date
 
-## Run Tests
-
-```bash
-go test ./tests/...
-```
-
 ## Database Schema
 
 ```sql
@@ -151,4 +145,3 @@ go.mod                       - Dependencies
 **Module not found errors:**
 - Run: `go mod download && go mod tidy`
 
-That's it! 🚀

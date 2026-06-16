@@ -1,9 +1,0 @@
-version: "2"
-sql:
-  - engine: "postgresql"
-    queries: "./queries.sql"
-    schema: "./schema.sql"
-    gen:
-      go:
-        out: "./generated"
-        package: "queries"

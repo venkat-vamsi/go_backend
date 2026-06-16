@@ -2,7 +2,6 @@ package main
 
 import (
 	"context"
-	"fmt"
 	"log"
 	"os"
 	"os/signal"
@@ -54,7 +53,7 @@ func main() {
 
 	// Initialize Fiber app
 	app := fiber.New(fiber.Config{
-		AppName: "User API",
+		AppName:      "User API",
 		ErrorHandler: middleware.ErrorHandler,
 	})
 
@@ -69,7 +68,7 @@ func main() {
 	logger.Info("starting server", zap.String("port", cfg.Port))
 
 	go func() {
-		if err := app.Listen(cfg.Port); err != nil && err != fiber.ErrListenerClosed {
+		if err := app.Listen(cfg.Port); err != nil {
 			logger.Error("server error", zap.Error(err))
 		}
 	}()
